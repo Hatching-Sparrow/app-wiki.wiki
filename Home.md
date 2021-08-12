@@ -13,7 +13,7 @@ Please take a look at the Contribution Guidelines and our Code of Conduct if you
 ### ------------------------------
 ###  Front-end   |      Reactjs
 ### ------------------------------
-###  Front-back  |      -------
+###  Back-end    |      -------
 ### ------------------------------
 ###  webserver   |      -------
 ###  ------------------------------
